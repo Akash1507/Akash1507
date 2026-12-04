@@ -1,7 +1,7 @@
 <h1 align="center">Akash Sharma</h1>
 
 <p align="center">
-  Lead Software engineer. I like building backend systems from scratch<br/>
+  Lead Software Engineer. I like building backend systems from scratch<br/>
   and writing about how they work.
 </p>
 
